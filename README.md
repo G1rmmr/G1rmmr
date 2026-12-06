@@ -21,9 +21,9 @@
   <table>
     <tbody>
       <tr>
-          <td><a href=https://github.com/G1rmmr/codex-mini><img src="./codex-mini.png" height=300 width=300 /></a></td>
-          <td><a href=https://github.com/G1rmmr/opengl-tutorial><img src="./white-ashes.png" height=300 width=300 /></a></td>
-          <td><a href=https://github.com/G1rmmr/mirengine-cpp><img src="./mir-logo.png" height=300 width=300 /></a></td>
+          <td><a href=https://github.com/G1rmmr/codex-mini><img src="./projects/codex-mini.png" height=300 width=300 /></a></td>
+          <td><a href=https://github.com/G1rmmr/opengl-tutorial><img src="./projects/white-ashes.png" height=300 width=300 /></a></td>
+          <td><a href=https://github.com/G1rmmr/mirengine-cpp><img src="./projects/mir-logo.png" height=300 width=300 /></a></td>
       </tr>
     </tbody>
   </table>
